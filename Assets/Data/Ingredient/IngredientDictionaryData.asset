@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5ce126871e5bad4f9285719b61d801e, type: 3}
+  m_Name: IngredientDictionaryData
+  m_EditorClassIdentifier: Assembly-CSharp::IngredientDictionaryData
+  entries:
+  - key: stone
+    displayName: "\uB3CC"
+    icon: {fileID: 1284405727, guid: 759400cf564f0724ca506d71cb3075f8, type: 3}
+  - key: glow
+    displayName: "\uBC1C\uAD11\uC11D"
+    icon: {fileID: -832857840, guid: 62a0440bcb8954740ab0e5d9917e87e2, type: 3}
+  - key: wood
+    displayName: "\uB098\uBB34"
+    icon: {fileID: 235622859, guid: 9041821ab0205ff48b37249f69e48965, type: 3}
+  - key: iron_bar
+    displayName: "\uCCA0\uAD34"
+    icon: {fileID: 1884436279, guid: 017532ddcc907934c92e6fc148ab61af, type: 3}
+  - key: Jewel
+    displayName: "\uBCF4\uC11D"
+    icon: {fileID: -936211341, guid: ae4afa62542c7f349a954f9176a2478d, type: 3}
